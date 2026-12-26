@@ -1,0 +1,415 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Consistency.AI - Learn Python, practice coding and prepare for DSA.">
+  <title>Consistency.AI | Learn. Practice. Grow.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a class="logo" href="#home" onclick="showPage('home')">
+    <span class="logo-icon">C</span>
+    Consistency<span class="logo-ai">.AI</span>
+  </a>
+
+  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+
+  <nav id="navLinks">
+    <a href="#home" onclick="showPage('home')">Home</a>
+    <a href="#roadmap" onclick="showPage('roadmap')">Roadmap</a>
+    <a href="#schedule" onclick="showPage('schedule')">Schedule</a>
+    <a href="#quiz" onclick="showPage('quiz')">Quiz</a>
+    <a href="#playground" onclick="showPage('playground')">Playground</a>
+    <a href="#dashboard" onclick="showPage('dashboard')">Dashboard</a>
+    <a href="#planner" onclick="showPage('planner')">Planner</a>
+    <a href="#faq" onclick="showPage('faq')">FAQ</a>
+  </nav>
+
+  <button class="theme-button" onclick="toggleTheme()" aria-label="Toggle theme">☾</button>
+</header>
+
+<main>
+
+  <!-- HOME PAGE -->
+  <section class="page active" id="home">
+    <div class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">LEARN • PRACTICE • GROW</span>
+        <h1>Build Your Future<br>With <span>Consistency.AI</span></h1>
+        <p class="hero-description">
+          Master Python from the basics, develop problem-solving skills,
+          and prepare for your DSA journey with a structured learning plan.
+        </p>
+
+        <div class="hero-buttons">
+          <button class="primary-btn" onclick="goToSignup()">
+            Join the Course <span>→</span>
+          </button>
+          <button class="secondary-btn" onclick="showPage('roadmap')">
+            Explore Roadmap
+          </button>
+        </div>
+
+        <div class="hero-stats">
+          <div><strong>12 Weeks</strong><small>Python Learning</small></div>
+          <div><strong>84 Days</strong><small>Structured Practice</small></div>
+          <div><strong>Week 13+</strong><small>DSA Journey</small></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="code-window">
+          <div class="window-top">
+            <span></span><span></span><span></span>
+            <small>your_future.py</small>
+          </div>
+          <div class="code-content">
+            <p><span class="code-purple">def</span> <span class="code-blue">build_future</span>():</p>
+            <p class="indent"><span class="code-purple">while</span> True:</p>
+            <p class="indent2">learn()</p>
+            <p class="indent2">practice()</p>
+            <p class="indent2">improve()</p>
+            <p class="indent"><span class="code-purple">return</span> <span class="code-green">"Success!"</span></p>
+            <br>
+            <p class="code-comment"># Small steps. Big results.</p>
+            <p class="code-output">>>> build_future()</p>
+            <p class="code-green">'Success!'</p>
+          </div>
+          <div class="code-bottom">● Python Learning Environment</div>
+        </div>
+        <div class="floating-card">🚀 Keep growing every day!</div>
+      </div>
+    </div>
+
+    <div class="section-heading">
+      <span class="eyebrow">YOUR LEARNING JOURNEY</span>
+      <h2>Everything You Need to Grow</h2>
+      <p>Learn step by step, practise regularly and measure your progress.</p>
+    </div>
+
+    <div class="feature-grid">
+      <article class="feature-card" onclick="showPage('roadmap')">
+        <div class="feature-icon">🗺️</div>
+        <h3>Learning Roadmap</h3>
+        <p>Follow a clear Python-to-DSA learning path.</p>
+        <span class="card-link">Explore →</span>
+      </article>
+      <article class="feature-card" onclick="showPage('quiz')">
+        <div class="feature-icon">🧠</div>
+        <h3>Python Quiz</h3>
+        <p>Test your understanding with interactive questions.</p>
+        <span class="card-link">Start Quiz →</span>
+      </article>
+      <article class="feature-card" onclick="showPage('playground')">
+        <div class="feature-icon">💻</div>
+        <h3>Code Playground</h3>
+        <p>Write and run Python code in your browser.</p>
+        <span class="card-link">Start Coding →</span>
+      </article>
+      <article class="feature-card" onclick="showPage('dashboard')">
+        <div class="feature-icon">📊</div>
+        <h3>Progress Dashboard</h3>
+        <p>Track quiz scores, completed tasks and XP.</p>
+        <span class="card-link">View Progress →</span>
+      </article>
+    </div>
+
+    <!-- CURRICULUM -->
+    <div class="section-heading">
+      <span class="eyebrow">THE CURRICULUM</span>
+      <h2>From Python Basics to DSA</h2>
+      <p>A structured journey designed to build strong programming foundations.</p>
+    </div>
+
+    <div class="curriculum-grid">
+      <article class="curriculum-card">
+        <span class="tag">WEEKS 01–12</span>
+        <h3>🐍 Python Programming</h3>
+        <h2>Days 1–84</h2>
+        <p>Learn programming fundamentals, write code and solve problems.</p>
+        <button class="text-btn" onclick="showPage('roadmap')">View Python Roadmap →</button>
+      </article>
+      <article class="curriculum-card dsa-card">
+        <span class="tag">FROM WEEK 13</span>
+        <h3>⚡ Data Structures & Algorithms</h3>
+        <h2>DSA Journey</h2>
+        <p>Begin problem-solving with arrays, strings, searching, sorting and more.</p>
+        <button class="text-btn" onclick="showPage('roadmap')">Explore DSA →</button>
+      </article>
+    </div>
+
+    <!-- WEEKLY RHYTHM -->
+    <div class="section-heading">
+      <span class="eyebrow">WEEKLY RHYTHM</span>
+      <h2>Build a Consistent Routine</h2>
+      <p>A balanced weekly plan to learn, practise and prepare.</p>
+    </div>
+
+    <div class="rhythm-grid">
+      <div class="rhythm-card"><span>MON – FRI</span><h3>📘 Learn & Practice</h3><p>Understand concepts and solve coding exercises.</p></div>
+      <div class="rhythm-card"><span>SATURDAY</span><h3>🎯 Interview Day</h3><p>Revise topics and practise interview questions.</p></div>
+      <div class="rhythm-card"><span>SUNDAY</span><h3>🧩 Aptitude Day</h3><p>Practise logical reasoning and aptitude questions.</p></div>
+    </div>
+
+    <!-- SIGNUP -->
+    <div class="signup-section" id="signup">
+      <div class="signup-text">
+        <span class="eyebrow">START YOUR JOURNEY</span>
+        <h2>Your Future Starts With One Step.</h2>
+        <p>Take the first step towards learning programming. Join the course and make progress every week.</p>
+        <div class="signup-points">
+          <p>✓ Structured 12-week Python curriculum</p>
+          <p>✓ Coding practice and quizzes</p>
+          <p>✓ Preparation for your DSA journey</p>
+        </div>
+      </div>
+
+      <form class="signup-form" id="signupForm">
+        <h3>Join Consistency.AI</h3>
+        <p>Enter your details to get started.</p>
+
+        <label for="studentName">Full Name</label>
+        <input type="text" id="studentName" placeholder="Enter your name" required minlength="2">
+
+        <label for="studentEmail">Email Address</label>
+        <input type="email" id="studentEmail" placeholder="Enter your email" required>
+
+        <label for="studentPhone">Phone Number</label>
+        <input type="tel" id="studentPhone" placeholder="10-digit phone number"
+               required pattern="[6-9][0-9]{9}" maxlength="10">
+
+        <button class="primary-btn full-btn" type="submit">Submit Registration →</button>
+        <p id="formMessage" class="form-message" role="status"></p>
+        <small>Your information is processed in this browser only. No backend is connected.</small>
+      </form>
+    </div>
+  </section>
+
+  <!-- ROADMAP PAGE -->
+  <section class="page" id="roadmap">
+    <div class="page-banner">
+      <span class="eyebrow">YOUR LEARNING PATH</span>
+      <h1>Python to DSA Roadmap</h1>
+      <p>Build your foundation in 84 days and begin DSA from Week 13.</p>
+    </div>
+    <div class="content-container">
+      <div class="roadmap-list" id="roadmapList"></div>
+      <div class="callout">
+        <h2>⚡ What's Next? DSA from Week 13</h2>
+        <p>After completing Python, begin Data Structures and Algorithms to improve your problem-solving skills.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE PAGE -->
+  <section class="page" id="schedule">
+    <div class="page-banner">
+      <span class="eyebrow">STAY CONSISTENT</span>
+      <h1>Your Weekly Schedule</h1>
+      <p>Follow the weekly rhythm to make steady progress.</p>
+    </div>
+    <div class="content-container">
+      <div class="schedule-grid">
+        <article class="schedule-card"><span>MONDAY</span><h2>📘 Learn</h2><p>Understand new Python concepts.</p><small>Concept learning</small></article>
+        <article class="schedule-card"><span>TUESDAY</span><h2>💻 Practice</h2><p>Write programs based on Monday's topic.</p><small>Coding exercises</small></article>
+        <article class="schedule-card"><span>WEDNESDAY</span><h2>📚 Deepen</h2><p>Learn the next concept and take notes.</p><small>Concept learning</small></article>
+        <article class="schedule-card"><span>THURSDAY</span><h2>🧩 Solve</h2><p>Practise problems and improve logic.</p><small>Problem solving</small></article>
+        <article class="schedule-card"><span>FRIDAY</span><h2>🔁 Revise</h2><p>Review the week's topics and code.</p><small>Revision</small></article>
+        <article class="schedule-card special"><span>SATURDAY</span><h2>🎯 Interview Day</h2><p>Practise interview questions and explain your solutions.</p><small>Interview preparation</small></article>
+        <article class="schedule-card special"><span>SUNDAY</span><h2>🧠 Aptitude</h2><p>Practise quantitative aptitude and logical reasoning.</p><small>Aptitude practice</small></article>
+      </div>
+      <div class="callout">
+        <h2>Remember</h2>
+        <p>Consistency matters more than studying everything in one day. Keep practising!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ PAGE -->
+  <section class="page" id="quiz">
+    <div class="page-banner">
+      <span class="eyebrow">TEST YOUR KNOWLEDGE</span>
+      <h1>Python Knowledge Quiz</h1>
+      <p>Answer the questions and check your understanding.</p>
+    </div>
+    <div class="quiz-box">
+      <div class="quiz-top">
+        <span id="questionCount">Question 1 of 5</span>
+        <span id="quizScore">Score: 0</span>
+      </div>
+      <div class="progress-track"><div id="quizProgress"></div></div>
+      <h2 id="questionText"></h2>
+      <div id="answerOptions" class="answer-options"></div>
+      <p id="answerFeedback" class="answer-feedback" aria-live="polite"></p>
+      <div class="quiz-controls">
+        <button class="primary-btn" id="nextQuestion" onclick="nextQuestion()" disabled>Next Question →</button>
+        <button class="secondary-btn" onclick="restartQuiz()">Restart Quiz</button>
+      </div>
+      <div id="quizResult" class="quiz-result"></div>
+    </div>
+  </section>
+
+  <!-- PLAYGROUND PAGE -->
+  <section class="page" id="playground">
+    <div class="page-banner">
+      <span class="eyebrow">PRACTICE YOUR SKILLS</span>
+      <h1>Python Playground</h1>
+      <p>Write Python code and run it directly in your browser.</p>
+    </div>
+    <div class="playground-box">
+      <div class="editor-header">
+        <span>● main.py</span>
+        <span>Python Editor</span>
+      </div>
+      <textarea id="pythonCode" spellcheck="false" aria-label="Python code editor">name = "Consistency.AI"
+print("Hello, " + name)
+print("Keep learning and growing!")</textarea>
+      <div class="editor-actions">
+        <button class="primary-btn" onclick="runPython()">▶ Run Code</button>
+        <button class="secondary-btn" onclick="clearOutput()">Clear Output</button>
+      </div>
+      <div class="output-area">
+        <h3>Output</h3>
+        <pre id="pythonOutput">Your output will appear here...</pre>
+      </div>
+      <p class="note">The first run needs an internet connection to load the Python runtime.</p>
+    </div>
+  </section>
+
+  <!-- DASHBOARD PAGE -->
+  <section class="page" id="dashboard">
+    <div class="page-banner">
+      <span class="eyebrow">YOUR ACHIEVEMENTS</span>
+      <h1>Learning Dashboard</h1>
+      <p>Every small step brings you closer to your goal.</p>
+    </div>
+    <div class="content-container">
+      <div class="dashboard-grid">
+        <div class="stat-card"><span>⭐</span><h2 id="xpValue">0 XP</h2><p>Total Experience</p></div>
+        <div class="stat-card"><span>🔥</span><h2 id="streakValue">0 Days</h2><p>Study Streak</p></div>
+        <div class="stat-card"><span>🧠</span><h2 id="quizValue">0</h2><p>Quiz Questions Correct</p></div>
+        <div class="stat-card"><span>✅</span><h2 id="taskValue">0</h2><p>Completed Tasks</p></div>
+      </div>
+      <div class="dashboard-panel">
+        <h2>Your Achievements</h2>
+        <div class="badges">
+          <div class="achievement" id="badgeQuiz">🧠<p>Quiz Starter</p><small>Answer a quiz correctly</small></div>
+          <div class="achievement" id="badgeTasks">✅<p>Task Finisher</p><small>Complete 5 tasks</small></div>
+          <div class="achievement" id="badgeStreak">🔥<p>Consistency Star</p><small>Study 3 days in a row</small></div>
+        </div>
+      </div>
+      <div class="dashboard-panel">
+        <h2>Learning Progress</h2>
+        <p>Complete your daily study tasks to build your progress.</p>
+        <div class="progress-track"><div id="taskProgress"></div></div>
+        <p id="progressLabel">0% tasks completed</p>
+        <button class="primary-btn" onclick="showPage('planner')">Open Study Planner →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANNER PAGE -->
+  <section class="page" id="planner">
+    <div class="page-banner">
+      <span class="eyebrow">PLAN YOUR SUCCESS</span>
+      <h1>Daily Study Planner</h1>
+      <p>Add tasks, complete them and build your study routine.</p>
+    </div>
+    <div class="planner-box">
+      <h2>Today's Tasks</h2>
+      <form id="taskForm" class="task-form">
+        <input id="taskInput" type="text" placeholder="Enter a study task..." required>
+        <button class="primary-btn" type="submit">+ Add Task</button>
+      </form>
+      <div id="taskList"></div>
+      <p id="emptyTasks">No tasks yet. Add your first study task!</p>
+    </div>
+  </section>
+
+  <!-- FAQ PAGE -->
+  <section class="page" id="faq">
+    <div class="page-banner">
+      <span class="eyebrow">NEED HELP?</span>
+      <h1>Frequently Asked Questions</h1>
+      <p>Find answers to common questions about the course.</p>
+    </div>
+    <div class="faq-container">
+      <details class="faq-item">
+        <summary>What is Consistency.AI?</summary>
+        <p>Consistency.AI is a structured learning platform designed to help learners study Python, practise coding and prepare for DSA.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How long is the Python curriculum?</summary>
+        <p>The Python learning block covers 12 weeks, from Day 1 to Day 84.</p>
+      </details>
+      <details class="faq-item">
+        <summary>When does DSA start?</summary>
+        <p>The DSA journey begins from Week 13, after the Python learning block.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What happens on Saturdays and Sundays?</summary>
+        <p>Saturday is for interview preparation. Sunday is for aptitude practice.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can I practise Python on this website?</summary>
+        <p>Yes. Open the Playground page, write Python code and click Run Code. An internet connection is needed to load the Python runtime.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Does the signup form send my details to the company?</summary>
+        <p>No. This is a frontend demonstration. The form validates your details and displays a success message, but it does not send data to a server or email.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+
+<!-- AI DISCLOSURE SECTION -->
+<section class="ai-disclosure">
+    <div class="ai-disclosure-content">
+        <span class="section-tag">TRANSPARENCY</span>
+
+        <h2>AI Tools & Acknowledgement</h2>
+
+        <p>
+            AI tools were used during the development
+            of this website for brainstorming ideas,
+            debugging code, improving the UI design,
+            and learning responsive web development.
+            The code was reviewed, customized, and
+            tested by me.
+        </p>
+
+        <p class="ai-tool-name">
+            Tools Used: ChatGPT, Visual Studio Code
+        </p>
+    </div>
+</section>
+
+
+<!-- FOOTER SECTION -->
+<footer>
+    <a class="logo footer-logo" href="#home"
+       onclick="showPage('home')">
+        Consistency<span class="logo-ai">.AI</span>
+    </a>
+
+    <p>Learn consistently. Practise regularly. Grow confidently.</p>
+
+    <p class="copyright">
+        © 2026 Consistency.AI. All rights reserved.
+    </p>
+</footer>
+
+
+<!-- SCRIPTS -->
+<script src="https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
+
